@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img">
+  <title>Engineering DNA</title>
+  <desc>Komal is connected to backend, frontend, data, applied machine learning and engineering tooling.</desc>
+  <rect width="900" height="480" rx="14" fill="#0D1117"/>
+<style>@media (prefers-reduced-motion: reduce) {.motion {display:none}}</style>
+  <rect x="16" y="16" width="868" height="448" rx="14" fill="none" stroke="#44345E"/>
+  <path d="M390 201 C335 170 300 138 250 108" fill="none" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 7"/>
+  <path d="M510 201 C565 170 600 138 650 108" fill="none" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 7"/>
+  <path d="M390 250 C335 280 293 313 250 330" fill="none" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 7"/>
+  <path d="M510 250 C565 280 607 313 650 330" fill="none" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 7"/>
+  <path d="M450 290 V379" fill="none" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 7"/>
+<g class="motion">  <circle r="3.5" fill="#67E8F9" opacity="0">
+    <animateMotion path="M390 201 C335 170 300 138 250 108" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;.65;0;0" keyTimes="0;.12;.38;.57;1" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="3.5" fill="#67E8F9" opacity="0">
+    <animateMotion path="M510 250 C565 280 607 313 650 330" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;.65;0;0" keyTimes="0;.12;.38;.57;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+</g>  <circle cx="450" cy="225" r="76" fill="none" stroke="#44345E" stroke-dasharray="3 7"/>
+  <circle cx="450" cy="225" r="65" fill="#161B22" stroke="#A78BFA"/>
+  <text x="450" y="222" fill="#C4B5FD" text-anchor="middle" font-family="monospace" font-size="23" font-weight="700">KOMAL</text>
+  <text x="450" y="248" fill="#F5F3FF" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="17">Core engine</text>
+  <rect x="50" y="47" width="200" height="82" rx="14" fill="#161B22" stroke="#44345E"/>
+  <circle cx="66" cy="70" r="3" fill="#A78BFA"/>
+  <text x="150" y="76" fill="#C4B5FD" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="18" font-weight="700">Backend</text>
+  <text x="150" y="100" fill="#F5F3FF" text-anchor="middle" font-family="monospace" font-size="17">Java · Spring Boot</text>
+  <text x="150" y="120" fill="#F5F3FF" text-anchor="middle" font-family="monospace" font-size="17">REST</text>
+  <rect x="650" y="47" width="200" height="82" rx="14" fill="#161B22" stroke="#44345E"/>
+  <circle cx="666" cy="70" r="3" fill="#A78BFA"/>
+  <text x="750" y="76" fill="#C4B5FD" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="18" font-weight="700">Frontend</text>
+  <text x="750" y="100" fill="#F5F3FF" text-anchor="middle" font-family="monospace" font-size="17">React · TypeScript</text>
+  <text x="750" y="120" fill="#F5F3FF" text-anchor="middle" font-family="monospace" font-size="17">HTML/CSS</text>
+  <rect x="50" y="309" width="200" height="82" rx="14" fill="#161B22" stroke="#44345E"/>
+  <circle cx="66" cy="332" r="3" fill="#A78BFA"/>
+  <text x="150" y="338" fill="#C4B5FD" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="18" font-weight="700">Data</text>
+  <text x="150" y="368" fill="#F5F3FF" text-anchor="middle" font-family="monospace" font-size="17">SQL · MySQL</text>
+  <rect x="650" y="309" width="200" height="82" rx="14" fill="#161B22" stroke="#44345E"/>
+  <circle cx="666" cy="332" r="3" fill="#A78BFA"/>
+  <text x="750" y="338" fill="#C4B5FD" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="18" font-weight="700">Applied ML</text>
+  <text x="750" y="362" fill="#F5F3FF" text-anchor="middle" font-family="monospace" font-size="17">Python · scikit-learn</text>
+  <text x="750" y="382" fill="#F5F3FF" text-anchor="middle" font-family="monospace" font-size="17">MNE</text>
+  <rect x="350" y="379" width="200" height="82" rx="14" fill="#161B22" stroke="#44345E"/>
+  <circle cx="366" cy="402" r="3" fill="#A78BFA"/>
+  <text x="450" y="408" fill="#C4B5FD" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="18" font-weight="700">Engineering tools</text>
+  <text x="450" y="438" fill="#F5F3FF" text-anchor="middle" font-family="monospace" font-size="17">Git · Maven · Postman</text>
+
+</svg>

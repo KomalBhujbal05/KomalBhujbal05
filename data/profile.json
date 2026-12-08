@@ -1,0 +1,93 @@
+{
+  "login": "KomalBhujbal05",
+  "name": "Komal Bhujbal",
+  "verified": {
+    "publicProfile": "https://github.com/KomalBhujbal05",
+    "projectExperience": [
+      {
+        "project": "CloudTrack",
+        "stack": [
+          "Python",
+          "FastAPI",
+          "SQLAlchemy",
+          "PostgreSQL"
+        ]
+      }
+    ]
+  },
+  "selfReported": {
+    "location": "Pune, India",
+    "education": {
+      "degree": "B.Tech Computer Engineering",
+      "institution": "GHRCEM Pune",
+      "year": 2026
+    },
+    "skills": {
+      "backend": [
+        "Java",
+        "Spring Boot",
+        "REST"
+      ],
+      "frontend": [
+        "React foundations",
+        "TypeScript foundations",
+        "HTML/CSS"
+      ],
+      "data": [
+        "SQL",
+        "MySQL"
+      ],
+      "appliedML": [
+        "Python",
+        "scikit-learn",
+        "MNE"
+      ],
+      "tools": [
+        "Git",
+        "Maven",
+        "Postman"
+      ]
+    }
+  },
+  "learningGoals": [
+    "Spring AI",
+    "LLM APIs",
+    "Prompting",
+    "RAG",
+    "Model integration with FastAPI and SQLAlchemy",
+    "Accessible full-stack flows",
+    "Docker",
+    "CI/CD",
+    "Linux",
+    "Cloud fundamentals",
+    "Data structures and algorithms"
+  ],
+  "projects": [
+    {
+      "name": "Gene Mapping with Schizophrenia Pattern",
+      "status": "academic research",
+      "source": "self-reported"
+    },
+    {
+      "name": "ShiftTrack",
+      "status": "internship project",
+      "source": "self-reported"
+    },
+    {
+      "name": "CloudTrack",
+      "status": "public repository",
+      "url": "https://github.com/KomalBhujbal05/cloudeTrack"
+    },
+    {
+      "name": "SpendWise",
+      "status": "in development",
+      "source": "self-reported"
+    },
+    {
+      "name": "SkillMatch AI",
+      "status": "planned",
+      "source": "self-reported"
+    }
+  ],
+  "contacts": []
+}

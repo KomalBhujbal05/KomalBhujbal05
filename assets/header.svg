@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img">
+  <title>Komal Bhujbal — Software Engineer and AI Explorer</title>
+  <desc>Two neural clusters frame Komal’s name and portfolio tagline.</desc>
+  <rect width="960" height="280" rx="14" fill="#0D1117"/>
+<style>@media (prefers-reduced-motion: reduce) {.motion {display:none}}</style>
+  <rect x="16" y="16" width="928" height="248" rx="14" fill="none" stroke="#44345E"/>
+  <path d="M45 80 L104 49" fill="none" stroke="#44345E" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 5"/>
+  <path d="M45 80 L162 103" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <path d="M45 80 L50 175" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <path d="M104 49 L162 103" fill="none" stroke="#44345E" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 5"/>
+  <path d="M162 103 L216 140" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <path d="M162 103 L109 225" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <path d="M109 225 L216 140" fill="none" stroke="#44345E" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 5"/>
+  <path d="M50 175 L109 225" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <path d="M50 175 L162 103" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <circle cx="45" cy="80" r="3.5" fill="#C4B5FD"/>
+  <circle cx="45" cy="80" r="8" fill="none" stroke="#44345E"/>
+  <circle cx="104" cy="49" r="3.5" fill="#C4B5FD"/>
+  <circle cx="104" cy="49" r="8" fill="none" stroke="#44345E"/>
+  <circle cx="162" cy="103" r="3.5" fill="#C4B5FD"/>
+  <circle cx="162" cy="103" r="8" fill="none" stroke="#44345E"/>
+  <circle cx="216" cy="140" r="5" fill="#C4B5FD"/>
+  <circle cx="216" cy="140" r="13" fill="none" stroke="#44345E"/>
+  <circle cx="109" cy="225" r="3.5" fill="#C4B5FD"/>
+  <circle cx="109" cy="225" r="8" fill="none" stroke="#44345E"/>
+  <circle cx="50" cy="175" r="3.5" fill="#C4B5FD"/>
+  <circle cx="50" cy="175" r="8" fill="none" stroke="#44345E"/>
+<g class="motion">  <circle r="3.5" fill="#67E8F9" opacity="0">
+    <animateMotion path="M45 80 L162 103 L216 140" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;.65;0;0" keyTimes="0;.12;.38;.57;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</g>  <path d="M915 80 L856 49" fill="none" stroke="#44345E" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 5"/>
+  <path d="M915 80 L798 103" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <path d="M915 80 L910 175" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <path d="M856 49 L798 103" fill="none" stroke="#44345E" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 5"/>
+  <path d="M798 103 L744 140" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <path d="M798 103 L851 225" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <path d="M851 225 L744 140" fill="none" stroke="#44345E" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 5"/>
+  <path d="M910 175 L851 225" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <path d="M910 175 L798 103" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round" opacity=".56"/>
+  <circle cx="915" cy="80" r="3.5" fill="#C4B5FD"/>
+  <circle cx="915" cy="80" r="8" fill="none" stroke="#44345E"/>
+  <circle cx="856" cy="49" r="3.5" fill="#C4B5FD"/>
+  <circle cx="856" cy="49" r="8" fill="none" stroke="#44345E"/>
+  <circle cx="798" cy="103" r="3.5" fill="#C4B5FD"/>
+  <circle cx="798" cy="103" r="8" fill="none" stroke="#44345E"/>
+  <circle cx="744" cy="140" r="5" fill="#C4B5FD"/>
+  <circle cx="744" cy="140" r="13" fill="none" stroke="#44345E"/>
+  <circle cx="851" cy="225" r="3.5" fill="#C4B5FD"/>
+  <circle cx="851" cy="225" r="8" fill="none" stroke="#44345E"/>
+  <circle cx="910" cy="175" r="3.5" fill="#C4B5FD"/>
+  <circle cx="910" cy="175" r="8" fill="none" stroke="#44345E"/>
+<g class="motion">  <circle r="3.5" fill="#67E8F9" opacity="0">
+    <animateMotion path="M915 80 L798 103 L744 140" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;.65;0;0" keyTimes="0;.12;.38;.57;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</g>  <path d="M440 95 H520" fill="none" stroke="#44345E" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="480" cy="95" r="3" fill="#A78BFA"/>
+  <text x="480" y="73" fill="#C4B5FD" text-anchor="middle" font-family="monospace" font-size="16">THE DEVELOPER’S NEURAL NETWORK</text>
+  <text x="480" y="132" fill="#F5F3FF" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="48" font-weight="700">Komal Bhujbal</text>
+  <text x="480" y="169" fill="#C4B5FD" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="23">Software Engineer and AI Explorer</text>
+  <text x="480" y="212" fill="#B3B0C2" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="16">Backend services · Applied AI · Continuous learning</text>
+
+</svg>

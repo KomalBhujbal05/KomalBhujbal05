@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 175" role="img">
+  <title>Public activity snapshot</title>
+  <desc>Activity data not yet available.</desc>
+  <rect width="900" height="175" rx="14" fill="#0D1117"/>
+  <rect x="24" y="24" width="852" height="127" rx="14" fill="#161B22" stroke="#44345E"/>
+  <text x="450" y="76" text-anchor="middle" fill="#C4B5FD" font-family="monospace" font-size="19">PUBLIC REPOSITORY SNAPSHOT</text>
+  <text x="450" y="113" text-anchor="middle" fill="#F5F3FF" font-family="Arial,sans-serif" font-size="26">Activity data not yet available</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img">
+  <title>K-Node, developer mascot</title>
+  <desc>An illustrated developer with dark hair and a lavender hoodie works at a laptop with a glowing three-node symbol.</desc>
+  <rect width="320" height="320" rx="14" fill="#0D1117"/>
+  <rect x="12" y="12" width="296" height="296" rx="14" fill="#161B22" stroke="#44345E"/>
+  <ellipse cx="160" cy="150" rx="126" ry="71" transform="rotate(-28 160 150)" fill="none" stroke="#44345E" stroke-width="2" stroke-dasharray="4 8"/>
+  <g class="motion">
+    <circle cx="72" cy="91" r="4" fill="#67E8F9"></circle>
+    <circle cx="249" cy="123" r="5" fill="#A78BFA"></circle>
+    <circle cx="224" cy="62" r="3" fill="#C4B5FD"></circle>
+  </g>
+  <g stroke="#0D1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M98 147 Q83 108 109 81 Q125 60 158 64 Q202 58 219 97 Q231 126 216 173 L196 204 H113Z" fill="#0D1117" stroke="#44345E"/>
+    <path d="M83 248 Q87 196 136 187 L181 187 Q225 193 232 248 L213 269 H99Z" fill="#A78BFA"/>
+    <path d="M121 194 Q154 184 190 195 L161 222Z" fill="#C4B5FD"/>
+    <path d="M115 129 Q112 84 160 84 Q205 84 206 132 L201 160 Q191 192 160 195 Q128 192 118 164Z" fill="#F5F3FF"/>
+    <path d="M105 132 Q94 93 126 76 Q151 64 176 75 Q203 75 215 105 L211 135 Q186 130 172 106 Q143 131 105 132Z" fill="#0D1117"/>
+    <path d="M122 110 Q132 90 156 88" fill="none" stroke="#44345E"/>
+    <ellipse cx="141" cy="147" rx="3.5" ry="5" fill="#0D1117" stroke="none"></ellipse>
+    <ellipse cx="180" cy="147" rx="3.5" ry="5" fill="#0D1117" stroke="none"></ellipse>
+    <path d="M152 166 Q160 174 170 165 M103 225 L112 248 M215 225 L207 246" fill="none"/>
+    <path d="M109 219 H211 Q217 219 215 225 L206 264 H114 L105 225 Q103 219 109 219Z" fill="#161B22" stroke="#C4B5FD"/>
+    <path d="M103 266 H217 L211 273 H109Z" fill="#C4B5FD"/>
+  </g>
+  <g stroke="#67E8F9" stroke-width="2.5" fill="#67E8F9">
+    <path d="M148 245 L160 235 L172 247Z" fill="none"/>
+    <circle cx="148" cy="245" r="2.7"/><circle cx="160" cy="235" r="2.7"/><circle cx="172" cy="247" r="2.7"/>
+  </g>
+
+</svg>

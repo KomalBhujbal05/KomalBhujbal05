@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img">
+  <title>Evolution</title>
+  <desc>Four chapters from computer engineering studies through current applied AI and engineering learning.</desc>
+  <rect width="900" height="340" rx="14" fill="#0D1117"/>
+  <path d="M60 44 V300" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round"/>
+  <rect x="92" y="21" width="784" height="62" rx="14" fill="#161B22" stroke="#44345E"/>
+  <path d="M60 52 H92" fill="none" stroke="#44345E" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="60" cy="52" r="9" fill="#0D1117" stroke="#A78BFA" stroke-width="2"/>
+  <circle cx="60" cy="52" r="3" fill="#C4B5FD"/>
+  <text x="112" y="50" fill="#F5F3FF" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="23" font-weight="700">Foundations</text>
+  <text x="112" y="74" fill="#B3B0C2" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="18">2026  /  B.Tech Computer Engineering · GHRCEM Pune</text>
+  <rect x="92" y="101" width="784" height="62" rx="14" fill="#161B22" stroke="#44345E"/>
+  <path d="M60 132 H92" fill="none" stroke="#44345E" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="60" cy="132" r="9" fill="#0D1117" stroke="#A78BFA" stroke-width="2"/>
+  <circle cx="60" cy="132" r="3" fill="#C4B5FD"/>
+  <text x="112" y="130" fill="#F5F3FF" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="23" font-weight="700">Explore intelligence</text>
+  <text x="112" y="154" fill="#B3B0C2" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="18">Final year  /  Gene mapping with schizophrenia patterns</text>
+  <rect x="92" y="181" width="784" height="62" rx="14" fill="#161B22" stroke="#44345E"/>
+  <path d="M60 212 H92" fill="none" stroke="#44345E" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="60" cy="212" r="9" fill="#0D1117" stroke="#A78BFA" stroke-width="2"/>
+  <circle cx="60" cy="212" r="3" fill="#C4B5FD"/>
+  <text x="112" y="210" fill="#F5F3FF" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="23" font-weight="700">Build real systems</text>
+  <text x="112" y="234" fill="#B3B0C2" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="18">Dec 2025–May 2026  /  ShiftTrack internship project</text>
+  <rect x="92" y="261" width="784" height="62" rx="14" fill="#161B22" stroke="#44345E"/>
+  <path d="M60 292 H92" fill="none" stroke="#44345E" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="60" cy="292" r="9" fill="#0D1117" stroke="#A78BFA" stroke-width="2"/>
+  <circle cx="60" cy="292" r="3" fill="#67E8F9"/>
+  <text x="112" y="290" fill="#F5F3FF" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="23" font-weight="700">Next frontier</text>
+  <text x="112" y="314" fill="#B3B0C2" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="18">Applied AI, backend fundamentals, DSA, and cloud basics</text>
+
+  <!-- To restore Enterprise exposure, expand the canvas and move Next frontier down by 80 SVG units.
+  <rect x="92" y="261" width="784" height="62" rx="14" fill="#161B22" stroke="#44345E"/>
+  <path d="M60 292 H92" fill="none" stroke="#44345E" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="60" cy="292" r="9" fill="#0D1117" stroke="#A78BFA" stroke-width="2"/>
+  <circle cx="60" cy="292" r="3" fill="#C4B5FD"/>
+  <text x="112" y="290" fill="#F5F3FF" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="23" font-weight="700">Enterprise exposure</text>
+  <text x="112" y="314" fill="#B3B0C2" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="18">Jul–Oct 2026  /  Infosys System Engineer Trainee</text>
+  -->
+</svg>

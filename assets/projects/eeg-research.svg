@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img">
+  <title>Gene Mapping with Schizophrenia Pattern</title>
+  <desc>ACADEMIC RESEARCH. Gene-expression associations with schizophrenia-related patterns. Python · MNE · scikit-learn, Streamlit.</desc>
+  <rect width="900" height="240" rx="14" fill="#0D1117"/>
+  <rect x="16" y="16" width="868" height="208" rx="14" fill="#161B22" stroke="#44345E"/>
+  <rect x="650" y="32" width="222" height="176" rx="14" fill="#0D1117" stroke="#44345E"/>
+  <path d="M28 36 H64" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round"/>
+  <text x="28" y="78" fill="#F5F3FF" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="30" font-weight="700">Gene Mapping with Schizophrenia Pattern</text>
+  <text x="28" y="116" fill="#B3B0C2" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="23">Gene-expression associations with</text>
+  <text x="28" y="144" fill="#B3B0C2" text-anchor="start" font-family="system-ui,Arial,sans-serif" font-size="23">schizophrenia-related patterns.</text>
+  <text x="28" y="181" fill="#C4B5FD" text-anchor="start" font-family="monospace" font-size="17">Python · MNE · scikit-learn</text>
+  <text x="28" y="203" fill="#C4B5FD" text-anchor="start" font-family="monospace" font-size="17">Streamlit</text>
+  <circle cx="760" cy="123" r="49" fill="none" stroke="#44345E"/>
+  <path d="M697 126 H719 L727 116 L735 136 L746 101 L754 149 L764 116 L773 130 L782 121 H822" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round"/>
+  <text x="761" y="184" fill="#C4B5FD" text-anchor="middle" font-family="monospace" font-size="15">ACADEMIC RESEARCH</text>
+
+</svg>
