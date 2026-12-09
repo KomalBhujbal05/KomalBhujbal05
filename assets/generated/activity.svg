@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 175" role="img">
-  <title>Public activity snapshot</title>
-  <desc>Activity data not yet available.</desc>
+  <title>Public repository snapshot for KomalBhujbal05</title>
+  <desc>11 original public repositories and 25 stars across them as of 2026-12-09 UTC. Forks excluded.</desc>
   <rect width="900" height="175" rx="14" fill="#0D1117"/>
   <rect x="24" y="24" width="852" height="127" rx="14" fill="#161B22" stroke="#44345E"/>
-  <text x="450" y="76" text-anchor="middle" fill="#C4B5FD" font-family="monospace" font-size="19">PUBLIC REPOSITORY SNAPSHOT</text>
-  <text x="450" y="113" text-anchor="middle" fill="#F5F3FF" font-family="Arial,sans-serif" font-size="26">Activity data not yet available</text>
+  <text x="48" y="60" fill="#C4B5FD" font-family="monospace" font-size="19">PUBLIC REPOSITORY SNAPSHOT</text>
+  <text x="852" y="60" text-anchor="end" fill="#B3B0C2" font-family="monospace" font-size="17">2026-12-09 UTC</text>
+  <text x="48" y="111" fill="#F5F3FF" font-family="Arial,sans-serif" font-size="26">11 original public repositories</text>
+  <text x="852" y="111" text-anchor="end" fill="#F5F3FF" font-family="Arial,sans-serif" font-size="26">25 stars across those repositories</text>
 </svg>
